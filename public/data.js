@@ -44,7 +44,7 @@ window.CELL = (function () {
       kort: 'sker fotosyntesen – socker av ljus, vatten och koldioxid'
     },
     vacuol: {
-      namn: 'Vacuol',
+      namn: 'Vakuol',
       funktion: 'En stor blåsa fylld av vatten som håller växten spänstig.',
       kort: 'är en blåsa med vatten som håller växten spänstig'
     }
@@ -96,11 +96,11 @@ window.CELL = (function () {
       svar: 'Rätt! Fotosyntesen sker i kloroplasten.', fel: 'Inte den. Fotosyntesen sker i kloroplasten.',
       hint: 'Kloroplasten är grön och gör socker av ljus, vatten och koldioxid.' },
     { niva: 3, cell: 'vaxt', del: 'vacuol', fraga: 'Var är den stora blåsan med vatten?',
-      svar: 'Rätt! Det här är vacuolen.', fel: 'Inte den. Vacuolen är den stora blåsan.',
-      hint: 'Vacuolen är den stora blåsan som håller växten spänstig.' },
+      svar: 'Rätt! Det här är vakuolen.', fel: 'Inte den. Vakuolen är den stora blåsan.',
+      hint: 'Vakuolen är den stora blåsan som håller växten spänstig.' },
     { niva: 3, cell: 'vaxt', del: 'cellkärna', fraga: 'Var sitter cellkärnan i växtcellen?',
-      svar: 'Rätt! Det här är cellkärnan.', fel: 'Inte den. Cellkärnan ligger vid sidan om vacuolen.',
-      hint: 'Cellkärnan ligger vid sidan om den stora vacuolen.' },
+      svar: 'Rätt! Det här är cellkärnan.', fel: 'Inte den. Cellkärnan ligger vid sidan om vakuolen.',
+      hint: 'Cellkärnan ligger vid sidan om den stora vakuolen.' },
     { niva: 3, cell: 'vaxt', del: 'cellmembran', fraga: 'Vilken del sitter innanför cellväggen och släpper in och ut ämnen?',
       svar: 'Rätt! Cellmembranet sitter innanför cellväggen.', fel: 'Inte den. Membranet är hinnan innanför skalet.',
       hint: 'Membranet är hinnan strax innanför cellväggen.' }

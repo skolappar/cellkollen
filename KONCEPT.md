@@ -10,7 +10,7 @@ Frågan står skriven och läses upp; rätt del blir grön. Ett tryck räcker �
    cytoplasma, mitokondrie, ribosom.
 2. Djurens cell: funktionen beskrivs ("I vilken del bildas energi genom cellandning?") → peka.
    Frågan avslöjar aldrig delens namn (kontrolleras av `verify.cjs`).
-3. Växtcellen: cellvägg, kloroplast, vacuol, cellkärna, cellmembran – namn och funktion blandat.
+3. Växtcellen: cellvägg, kloroplast, vakuol, cellkärna, cellmembran – namn och funktion blandat.
 
 **5-minuterssession:** 3 nivåer × 5 uppgifter = 15 uppgifter, en stjärna per rätt svar på första
 försöket, "en runda till"-knapp via nivåknappen och slutrutan.
@@ -19,7 +19,7 @@ försöket, "en runda till"-knapp via nivåknappen och slutrutan.
 
 **Vad barnet lär:** att känna igen cellens delar och koppla varje del till sin funktion –
 cellkärna (arvsmassa), mitokondrie (energi), ribosom (proteiner), cellmembran (in/ut),
-cytoplasma, och växtcellens cellvägg/kloroplast/vacuol.
+cytoplasma, och växtcellens cellvägg/kloroplast/vakuol.
 
 **Lgr22:** BI.7-9.2.1 – ”Kroppens celler samt några organ och organsystem och deras uppbyggnad,
 funktion och samverkan.” (ordagrant ur katalogens `get_curriculum`).

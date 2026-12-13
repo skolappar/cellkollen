@@ -7,7 +7,7 @@ Cellkollen is a learning app for children on [Skolappar](https://www.skolappar.o
 **https://cellkollen.skolappar.org/** – free, no account, works on a tablet, a phone and a computer.
 In the catalogue: https://www.skolappar.org/app/cellkollen
 
-> Peka på cellens delar – cellkärna, cellmembran, mitokondrie, ribosom, cytoplasma och växtcellens cellvägg, kloroplast och vacuol.
+> Peka på cellens delar – cellkärna, cellmembran, mitokondrie, ribosom, cytoplasma och växtcellens cellvägg, kloroplast och vakuol.
 
 ## About Skolappar
 
@@ -29,7 +29,7 @@ Publish the app wherever you like:
 
 ## About this app
 
-Peka på cellens delar – cellkärna, cellmembran, mitokondrie, ribosom, cytoplasma och växtcellens cellvägg, kloroplast och vacuol.
+Peka på cellens delar – cellkärna, cellmembran, mitokondrie, ribosom, cytoplasma och växtcellens cellvägg, kloroplast och vakuol.
 
 ![Cellkollen](public/kort.png)
 
@@ -37,7 +37,7 @@ Peka på cellens delar – cellkärna, cellmembran, mitokondrie, ribosom, cytopl
 
 ## Om appen
 
-Cellkollen lär ut cellens delar och vad de gör, för biologi åk 7–9. En cell ritas upp i taget och eleven pekar på rätt del. I nivå 1 står delens namn och eleven letar rätt på den i djurens cell; i nivå 2 beskrivs i stället vad delen gör (”I vilken del bildas energi genom cellandning?” → mitokondrien); i nivå 3 är det en växtcell med cellvägg, kloroplast och vacuol. Frågan skrivs och läses upp, rätt svar blir grönt och ger en stjärna, och fel svar kostar inget – efter två försök visar Kotten var delen sitter. 15 uppgifter i tre nivåer. Ingen inloggning, ingen reklam, inga länkar ut. Faktan bygger på läroböckernas cellbiologi. Tränar Lgr22, biologi åk 7–9: ”Kroppens celler samt några organ och organsystem och deras uppbyggnad, funktion och samverkan.”
+Cellkollen lär ut cellens delar och vad de gör, för biologi åk 7–9. En cell ritas upp i taget och eleven pekar på rätt del. I nivå 1 står delens namn och eleven letar rätt på den i djurens cell; i nivå 2 beskrivs i stället vad delen gör (”I vilken del bildas energi genom cellandning?” → mitokondrien); i nivå 3 är det en växtcell med cellvägg, kloroplast och vakuol. Frågan skrivs och läses upp, rätt svar blir grönt och ger en stjärna, och fel svar kostar inget – efter två försök visar Kotten var delen sitter. 15 uppgifter i tre nivåer. Ingen inloggning, ingen reklam, inga länkar ut. Faktan bygger på läroböckernas cellbiologi. Tränar Lgr22, biologi åk 7–9: ”Kroppens celler samt några organ och organsystem och deras uppbyggnad, funktion och samverkan.”
 
 ## Läroplanen
 
